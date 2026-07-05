@@ -4,6 +4,8 @@ DiskCat turns your Mac's storage into an interactive map you can explore.
 
 Point it at your whole drive or a single folder and it renders disk usage as a colorful treemap. Bigger blocks use more space, so large downloads, bloated caches, forgotten VMs, and heavy media folders are easy to spot.
 
+![DiskCat app screenshot](docs/images/diskcat-screenshot.png)
+
 ## Features
 
 - Visual treemap of files and folders sized by actual disk usage
